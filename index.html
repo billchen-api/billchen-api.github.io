@@ -897,4 +897,11 @@ place();addEventListener('resize',()=>{if(innerWidth!==w)place()});addEventListe
  const it=[...document.querySelectorAll('.g4-it')],T=(f,ms)=>setTimeout(f,ms);
  it.forEach((e,i)=>{const t=150+i*320;T(()=>e.classList.add('hb-lit'),t);T(()=>e.classList.add('hb-f'),t+180);T(()=>e.classList.remove('hb-lit'),t+900)});
  T(()=>h.classList.remove('hb-in'),150+(it.length-1)*320+1100)})();
-</script><script data-goatcounter="https://billchen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+</script><script>(function(){try{
+var u=new URL(location.href);if(!(u.searchParams.has('campaign')||u.searchParams.has('utm_campaign')))return;
+var done=false;function clean(){if(done)return;done=true;try{var v=new URL(location.href);v.searchParams.delete('campaign');v.searchParams.delete('utm_campaign');history.replaceState(history.state,'',v.pathname+(v.searchParams.toString()?'?'+v.searchParams.toString():'')+v.hash);}catch(e){}}
+var isGC=function(x){return typeof x==='string'&&x.indexOf('billchen.goatcounter.com/count')!==-1;};
+if(navigator.sendBeacon){var sb=navigator.sendBeacon;navigator.sendBeacon=function(url,data){var r=sb.apply(this,arguments);if(isGC(url))setTimeout(clean,0);return r;};}
+var d=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');if(d&&d.set){Object.defineProperty(HTMLImageElement.prototype,'src',{configurable:true,enumerable:d.enumerable,get:d.get,set:function(v){d.set.call(this,v);if(isGC(v))setTimeout(clean,0);}});}
+setTimeout(clean,5000);
+}catch(e){}})();</script><script data-goatcounter="https://billchen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
